@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "2026 Thailand Property Care Price Transparency Index"
+type: dataset
+authors:
+  - name: "Thailand Home Base"
+    website: "https://thailandhomebase.com/"
+version: "2026.12"
+date-released: "2026-12-23"
+url: "https://thailandhomebase.com/thailand/property-care-price-transparency-index"
+repository-code: "https://github.com/JSaun77/thailand-property-care-price-transparency-dataset"
+license: CC-BY-4.0
+abstract: "One row for each of the 192 listings in the Thailand Home Base property care directories for Phuket, Koh Samui, Pattaya, Bangkok, Hua Hin and Chiang Mai, recording whether each business publishes a price on its own website. 81 of the 192 listings (42.19%) publish a confirmed price."
+identifiers:
+  - type: other
+    value: "thb-thailand-property-care-price-transparency-2026-v1"
+    description: "Thailand Home Base dataset identifier"
+keywords:
+  - Thailand
+  - property care
+  - property management
+  - price transparency
+  - villa management fees
+  - open data

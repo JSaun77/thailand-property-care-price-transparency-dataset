@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://thailandhomebase.com/thailand/property-care-price-transparency-index#dataset",
+  "name": "2026 Thailand Property Care Price Transparency Index",
+  "description": "One row for each of the 192 listings in the Thailand Home Base property care directories for Phuket, Koh Samui, Pattaya, Hua Hin, Chiang Mai and Bangkok. Each row records the destination, business, listing URL, service category, whether the business publishes a price on its own website that Thailand Home Base could confirm, the published price text, the fee basis, the source URL and the date the listing was checked. 81 of the 192 listings (42.19%) publish a confirmed price. Listings were read on 22 Dec 2026; 1 Phuket listing was removed on 23 Dec 2026 at the owner's request, and the Mr Property Siam (Koh Samui) price text was updated on 23 Dec 2026.",
+  "identifier": "thb-thailand-property-care-price-transparency-2026-v1",
+  "version": "1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Thailand Home Base",
+    "url": "https://thailandhomebase.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Thailand Home Base",
+    "url": "https://thailandhomebase.com/"
+  },
+  "url": "https://thailandhomebase.com/thailand/property-care-price-transparency-index",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-23",
+  "temporalCoverage": "2026-10-27/2026-12-23",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Thailand",
+    "containsPlace": [
+      {"@type": "Place", "name": "Phuket"},
+      {"@type": "Place", "name": "Koh Samui"},
+      {"@type": "Place", "name": "Pattaya"},
+      {"@type": "Place", "name": "Hua Hin"},
+      {"@type": "Place", "name": "Chiang Mai"},
+      {"@type": "Place", "name": "Bangkok"}
+    ]
+  },
+  "keywords": ["Thailand", "property care", "property management", "price transparency", "villa management fees", "home watch"],
+  "variableMeasured": [
+    "destination",
+    "business_name",
+    "thb_listing_url",
+    "service_category",
+    "publishes_price",
+    "published_price_summary",
+    "fee_basis",
+    "source_url",
+    "checked_date"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "thailand-property-care-price-transparency-index-2026.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://thailandhomebase.com/thailand/property-care-price-transparency-index.csv"
+    }
+  ]
+}
